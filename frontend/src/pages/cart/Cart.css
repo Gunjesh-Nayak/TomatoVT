@@ -1,0 +1,223 @@
+.cart {
+  max-width: 1000px;
+  margin: 100px auto 50px; /* leaves room for fixed navbar */
+  padding: 20px;
+  background: #f9f9fb;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Table-like layout for titles */
+.cart-item-title {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px 100px 80px;
+  gap: 15px;
+  font-weight: 600;
+  color: #555;
+  font-size: 16px;
+}
+
+.cart-item hr {
+  border: none;
+  border-bottom: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+/* Each item row */
+.cart-item-details {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px 100px 80px;
+  gap: 15px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-item-details:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+/* Images */
+.cart-item-details img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Remove button */
+.cart-item-details button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.cart-item-details button:hover {
+  background: #e25454;
+}
+
+/* Cart bottom section */
+.cart-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* Cart total styling */
+.cart-total {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.cart-total h2 {
+  margin-bottom: 20px;
+}
+
+.cart-total-detail {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.cart-total button {
+  margin-top: 15px;
+  background: #4cafef;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s ease;
+}
+
+.cart-total button:hover {
+  background: #3a9bdc;
+}
+
+/* Promo code section */
+.cart-promo-code {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.promo-code p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.code-input {
+  display: flex;
+  gap: 10px;
+}
+
+.code-input input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.code-input button {
+  background: tomato;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.code-input button:hover {
+  background: #e05a3c;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .cart-item-title,
+  .cart-item-details {
+    grid-template-columns: 50px 1fr 70px 70px 70px 60px;
+    font-size: 14px;
+  }
+
+  .cart-bottom {
+    flex-direction: column;
+  }
+}
+/* Small device tweaks — iPhone mini & similar (~375px wide) */
+@media (max-width: 480px) {
+  /* Cart container padding */
+  .cart {
+    padding: 15px;
+    margin: 80px auto 30px;
+  }
+
+  /* Titles & item layout: fewer columns, narrower fixed widths */
+  .cart-item-title,
+  .cart-item-details {
+    grid-template-columns: 40px 1fr 60px 60px;
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  /* Images smaller */
+  .cart-item-details img {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Remove button smaller */
+  .cart-item-details button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  /* Cart bottom stacked */
+  .cart-bottom {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* Make boxes full width */
+  .cart-total,
+  .cart-promo-code {
+    flex: 1 1 100%;
+    padding: 15px;
+  }
+
+  /* Inputs & buttons more finger-friendly */
+  .code-input {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .code-input input,
+  .code-input button,
+  .cart-total button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

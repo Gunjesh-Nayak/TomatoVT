@@ -1,0 +1,151 @@
+/* LoginPopUp.css */
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.login-popup p{
+    color: #626161;
+}
+
+.login-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  backdrop-filter: blur(4px);
+  background: rgba(30, 30, 30, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.login-popup-container {
+  background: rgba(255, 255, 255, 0.8);
+  border: 3px solid rgba(255, 255, 255, 0.9);
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.3);
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  animation: fadein 0.5s ease;
+  transition: all 0.3s ease;
+}
+
+.login-popup-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.login-popup-title h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.login-popup-title img {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.3s ease;
+  filter: grayscale(70%);
+}
+
+.login-popup-title img:hover {
+  transform: rotate(180deg);
+  filter: grayscale(0%);
+}
+
+.login-popup-input {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.login-popup-input input {
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid black;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s ease, background-color 0.2s ease;
+}
+
+.login-popup-input input:focus {
+  outline: none;
+  /* border-color: #0078D4; */
+  border-color: #0078D4;
+  background-color: #fff;
+}
+
+.login{
+  background-image: linear-gradient(to right, #ff6a00, #ee0979); /* Ocean Breeze */
+  color: white;
+  border: none;
+  padding: 0.85rem;
+  width: 100%;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.login:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(255, 99, 71, 0.4);
+}
+
+
+.login-popup-condition {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: black;
+}
+
+.login-popup-condition input {
+  transform: scale(1.2);
+}
+
+.login-popup span {
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 0.3rem;
+  transition: text-decoration 0.2s ease;
+}
+
+.login-popup span:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 480px) {
+  .login-popup-container {
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+
+  .login-popup-title h2 {
+    font-size: 1.6rem;
+  }
+
+  button {
+    font-size: 0.95rem;
+  }
+}

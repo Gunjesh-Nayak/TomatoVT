@@ -1,0 +1,42 @@
+.explore-menu p{
+    color: gray;
+    margin: 2ch 0;
+    max-width: 60%;
+    font-size: 1.2rem;
+}
+.explore-menu{
+    font-weight: 550;
+    /* margin-top: 50px; */
+}
+
+.explore-menu .explore-menu-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0px;
+    padding-top: 50px;
+    gap: 40px;
+    overflow-x: scroll;
+}
+.explore-menu-list .explore-menu-list-item{
+    
+    justify-items: center;
+    cursor: pointer;
+    transition:  0.3s ease-in-out;
+}
+.explore-menu-list::-webkit-scrollbar {
+    display: none;
+}
+.explore-menu-list-item .active{
+   /* box-shadow: 2px 1px 2px 1px rgba(129, 123, 123, 0.8);  */
+    box-shadow: 0 0 40px red;
+    border-radius: 50%;
+   
+}
+
+@media (max-width:1050px) {
+    .explore-menu p{
+        max-width: 100%;
+        font-size: 14px;
+    }
+}

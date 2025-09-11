@@ -1,0 +1,18 @@
+.store-context{
+    margin: 30px 0px ;
+}
+.store-context h1{
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0px 0px 20px 0px;
+
+}
+.store-context .store-context-card{
+    display: flex;
+    margin: 30px 0px 30px 0px;
+    background-color: aqua;
+}
+.store-context-card-item img{
+    width:300px;
+    height: 300px;
+}

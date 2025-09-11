@@ -1,0 +1,203 @@
+/* Keep your existing navbar styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05); /* subtle shadow for separation */
+}
+
+/* Push down all page content so it doesn't hide behind navbar */
+
+
+
+.navbar .logo {
+    width: 180px;
+    height: 40px;
+}
+
+.navbar-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 20px;
+    color: #49557e;
+    cursor: pointer;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navbar button {
+    background-color: transparent;
+    align-items: center;
+    border: 2px solid tomato;
+    font-size: 16px;
+    color: #49557e;
+    padding: 10px 30px;
+    border-radius: 4ch;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.navbar button:hover {
+    background-color: #49557e;
+    color: white;
+}
+
+.navbar .active {
+    color: #000000;
+    border-bottom: 2px #49557e solid;
+}
+
+.navbar-search-icon {
+    position: relative;
+}
+
+.navbar-search-icon .dot {
+    position: absolute;
+    top: -5px;
+    right: -6px;
+    width: 10px;
+    height: 10px;
+    background-color: tomato;
+    border-radius: 50%;
+}
+
+/* Container that wraps both icon and dropdown */
+.navbar-profile {
+  position: relative;
+  display: inline-block;
+}
+
+/* Profile icon */
+.navbar-profile > img {
+  width: 50px;
+  height: 50px;
+  margin-right: 20px;
+  border-radius: 50%;
+  object-fit: contain;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+/* Dropdown menu */
+.navbar-profile-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  width: 180px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+  list-style: none;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+/* Show dropdown when hovering over either the icon or the dropdown */
+.navbar-profile:hover .navbar-profile-dropdown,
+.navbar-profile-dropdown:hover {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* Dropdown items */
+.navbar-profile-dropdown li {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: #333;
+  transition: background 0.2s ease;
+}
+
+.navbar-profile-dropdown li:hover {
+  background-color: #f5f5f5;
+}
+
+.navbar-profile-dropdown img {
+  width: 18px;
+  height: 18px;
+}
+
+.navbar-profile-dropdown hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 5px 0;
+}
+
+
+@media (max-width:1050px) {
+    .navbar .logo {
+        width: 150px;
+        /* height: 30px; */
+    }
+
+    .navbar-menu {
+        gap: 20px;
+        font-size: 17px;
+    }
+
+    .navbar-right {
+        gap: 30px;
+    }
+
+    .navbar-right img {
+        width: 30px;
+    }
+
+    .navbar-right button {
+        padding: 8px 25px;
+    }
+}
+
+
+@media (max-width:900px) {
+    .navbar .logo {
+        width: 120px;
+        /* height: 30px; */
+    }
+
+    .navbar-menu {
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .navbar-right {
+        gap: 20px;
+    }
+
+    .navbar-right img {
+        width: 20px;
+    }
+
+    .navbar-right button {
+        padding: 7px 20px;
+        font-size: 15px;
+    }
+}
+
+
+@media (max-width:700px) {
+
+    .navbar-menu {
+        display: none;
+    }
+
+}
