@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import './FoodItems.css';
+import './Fooditems.css';
 import { StoreContext } from '../context/StoreContext';
 
 const FoodItems = ({ id, name, price, description, image }) => {
